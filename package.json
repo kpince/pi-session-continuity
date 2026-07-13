@@ -2,6 +2,7 @@
   "name": "pi-session-continuity",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Local SQLite FTS session search and durable Markdown continuity for Pi",
   "keywords": ["pi-package", "pi", "memory", "sqlite", "fts5"],
   "pi": {
